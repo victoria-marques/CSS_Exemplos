@@ -1,0 +1,35 @@
+
+/* Cabeçalho */
+
+header{
+    background-color:white;
+    color: black;
+}
+
+/* Lista das matérias */
+
+li{
+    color: black;
+}
+
+/* Ultimas nóticias */
+
+h2{
+    background-color: white;
+    color: black;
+}
+
+/* Alerta */
+
+p{
+
+color: red;
+font-weight: bold;
+}
+
+/* verificar dados */
+
+div{
+    color: red;
+    font-weight: bold;
+}
